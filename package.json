@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "build:css": "postcss assets/main.css -o assets/main_browser.css"
+    "build:css": "postcss assets/main.css -o assets/main_browser.css",
+    "preinstall": "node preinstall.js"
   },
   "dependencies": {
     "body-scroll-lock": "^3.1.5",
